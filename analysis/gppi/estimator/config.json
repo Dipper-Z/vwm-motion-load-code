@@ -1,0 +1,23 @@
+{
+  "bids_root": "/media/dipper/12Tb/VWM/bids_vwm",
+  "cohort_tsv": "/media/dipper/12Tb/article/glm/target_spm_glm/derivatives/cohort_60sl.tsv",
+  "glm_root": "/media/dipper/12Tb/article/glm/target_spm_glm/derivatives/python_runwise_fwe05_v2",
+  "atlas_grid": "/media/dipper/12Tb/article/glm/ppi_execution_20261002/roi/AAL90_on_glm_grid.nii.gz",
+  "roi_table": "roi/ROI_selection_AAL90.tsv",
+  "tr": 1.0,
+  "dt": 0.05,
+  "lambda_rel": 0.01,
+  "block_duration": 45.5,
+  "rest_offset": 48.0,
+  "rest_duration": 6.0,
+  "workers": 12,
+  "roi_radius_mm": 6.0,
+  "seed_selection": "equal-weight four-task mean L7-L2 effect peak inside anatomical search; positive existing voxelwise FWE support in at least one task",
+  "target_selection": "equal-weight four-task mean Task-Rest effect peak inside anatomical search; positive existing voxelwise FWE support in at least one task",
+  "roi_signal": "nuisance-adjusted covariance first eigenvariate for both seed and target; sign aligned to adjusted ROI mean; sample SD standardized",
+  "deconvolution": "canonical SPM HRF, explicit relative-ridge inverse lambda_rel=0.01; not SPM Bayesian deconvolution",
+  "within_task_family": "all 4 seeds x 6 targets x 3 load-pair contrasts = 72 tests per task; BH-FDR separately within each task",
+  "cross_task_family": "all 24 edges x 3 load-pair contrasts = 72 tests separately for each prespecified direct comparison",
+  "selection_status": "same-cohort exploratory GLM-and-literature-informed analysis; previous gPPI results have already been observed",
+  "coefficient_levels": "descriptive PPI regression coefficients for load2/load4/load7/rest; inferential tests concern their paired differences"
+}

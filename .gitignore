@@ -1,0 +1,27 @@
+# Data and derived outputs
+*.nii
+*.nii.gz
+*.tsv
+*.csv
+*.mat
+*.zip
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
